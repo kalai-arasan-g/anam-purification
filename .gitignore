@@ -1,0 +1,14 @@
+# data (exported locally from CASdatasets; see data/README.md)
+data/casdata_export/
+# third-party code (downloaded by third_party/fetch_anam.sh)
+third_party/Actuarial-NAM/
+third_party/beMTPL97_code.py
+# experiment outputs (large; regenerate with the run_all.sh scripts)
+realdata/outputs/
+synthetic/outputs/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

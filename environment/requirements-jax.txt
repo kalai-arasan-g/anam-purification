@@ -1,0 +1,8 @@
+# Synthetic study and the scripts that build the paper's numbers and figures.
+# Tested with Python 3.13.
+jax==0.12.0.1
+optax==0.2.8
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2

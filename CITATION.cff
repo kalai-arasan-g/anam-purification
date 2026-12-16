@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Purifying neural additive models for insurance pricing: identifiable and stable rating factor effects"
+authors:
+  - family-names: "G"
+    given-names: "Kalaiarasan"
+    affiliation: "Amrita School of Artificial Intelligence, Coimbatore, Amrita Vishwa Vidyapeetham"
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/kalai-arasan-g/anam-purification"
+preferred-citation:
+  type: article
+  title: "Purifying neural additive models for insurance pricing: identifiable and stable rating factor effects"
+  authors:
+    - family-names: "G"
+      given-names: "Kalaiarasan"
+  year: 2026
+  notes: "Submitted to Insurance: Mathematics and Economics"
