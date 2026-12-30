@@ -4,7 +4,7 @@ Code and results for the paper
 
 > **Purifying neural additive models for insurance pricing: identifiable and stable rating factor effects.**
 > Kalaiarasan G, Amrita School of Artificial Intelligence, Coimbatore, Amrita Vishwa Vidyapeetham, India.
-> Submitted to *Insurance: Mathematics and Economics*, 2026.
+> Manuscript under review, 2026.
 
 Neural additive models with pairwise interactions are attractive for pricing because every term can be
 plotted. Using the authors' own code for the Actuarial Neural Additive Model (ANAM;
